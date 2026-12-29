@@ -6,12 +6,12 @@
 ## Headline metrics
 
 - **Segments compared:** 6
-- **Weighted-average KPI:** 11.392
+- **Weighted-average CO2 avoided (t per AED m):** 11.392
 - **Best segment:** Water project bond
-- **Best KPI:** 17.7696
+- **Highest CO2 avoided (t per AED m):** 17.7696
 - **Weakest segment:** Wind project bond
-- **Weakest KPI:** 4.2132
-- **Best-to-weakest gap:** 13.5565
+- **Lowest CO2 avoided (t per AED m):** 4.2132
+- **CO2 avoided (t per AED m) range:** 13.5565
 - **Segments above weighted average:** 4
 - **Total co2_avoided_tonnes:** 3989.36
 - **Total invested_aed_m:** 350.19
